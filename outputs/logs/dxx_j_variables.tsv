@@ -1,0 +1,94 @@
+variable	label
+SEQN	Respondent sequence number
+DXAEXSTS	Exam Status
+DXAHEBV	Head Bone Invalidity Code
+DXXHEA	Head Area (cm^2)
+DXXHEBMC	Head Bone Mineral Content (g)
+DXXHEBMD	Head Bone Mineral Density (g/cm^2)
+DXAHETV	Head Tissue Invalidity Code
+DXXHEFAT	Head Fat (g)
+DXDHELE	Head Lean excl BMC (g)
+DXXHELI	Head Lean incl BMC (g)
+DXDHETOT	Head Total (g)
+DXDHEPF	Head Percent Fat
+DXALABV	Left Arm Bone Invalidity Code
+DXXLAA	Left Arm Area (cm^2)
+DXXLABMC	Left Arm BMC (g)
+DXXLABMD	Left Arm BMD (g/cm^2)
+DXALATV	Left Arm Tissue Invalidity Code
+DXXLAFAT	Left Arm Fat (g)
+DXDLALE	Left Arm Lean excl BMC (g)
+DXXLALI	Left Arm Lean incl BMC (g)
+DXDLATOT	Left Arm Total (g)
+DXDLAPF	Left Arm Percent Fat
+DXALLBV	Left Leg Bone Invalidity Code
+DXXLLA	Left Leg Area (cm^2)
+DXXLLBMC	Left Leg BMC (g)
+DXXLLBMD	Left Leg BMD (g/cm^2)
+DXALLTV	Left Leg Tissue Invalidity Code
+DXXLLFAT	Left Leg Fat (g)
+DXDLLLE	Left Leg Lean excl BMC (g)
+DXXLLLI	Left Leg Lean incl BMC (g)
+DXDLLTOT	Left Leg Total (g)
+DXDLLPF	Left Leg Percent Fat
+DXARABV	Right Arm Bone Invalidity Code
+DXXRAA	Right Arm Area (cm^2)
+DXXRABMC	Right Arm BMC (g)
+DXXRABMD	Right Arm BMD (g/cm^2)
+DXARATV	Right Arm Tissue Invalidity Code
+DXXRAFAT	Right Arm Fat (g)
+DXDRALE	Right Arm Lean excl BMC (g)
+DXXRALI	Right Arm Lean incl BMC (g)
+DXDRATOT	Right Arm Total (g)
+DXDRAPF	Right Arm Percent Fat
+DXARLBV	Right Leg Bone Invalidity Code
+DXXRLA	Right Leg Area (cm^2)
+DXXRLBMC	Right Leg BMC (g)
+DXXRLBMD	Right Leg BMD(g/cm^2)
+DXARLTV	Right Leg Tissue Invalidity Code
+DXXRLFAT	Right Leg Fat (g)
+DXDRLLE	Right Leg Lean excl BMC (g)
+DXXRLLI	Right Leg Lean incl BMC (g)
+DXDRLTOT	Right Leg Total (g)
+DXDRLPF	Right Leg Percent Fat
+DXXLRA	Left Ribs Area (cm^2)
+DXXLRBMC	Left Ribs BMC (g)
+DXXLRBMD	Left Ribs BMD (g/cm^2)
+DXXRRA	Right Ribs Area (cm^2)
+DXXRRBMC	Right Ribs BMC (g)
+DXXRRBMD	Right Ribs BMD (g/cm^2)
+DXXTSA	Thoracic Spine Area (cm^2)
+DXXTSBMC	Thoracic Spine BMC (g)
+DXXTSBMD	Thoracic Spine BMD (g/cm^2)
+DXXLSA	Lumbar Spine Area (cm^2)
+DXXLSBMC	Lumbar Spine BMC (g)
+DXXLSBMD	Lumbar Spine BMD (g/cm^2)
+DXXPEA	Pelvis Area (cm^2)
+DXXPEBMC	Pelvis BMC (g)
+DXXPEBMD	Pelvis BMD (g/cm^2)
+DXATRBV	Trunk Bone Invalidity Code
+DXDTRA	Trunk Bone area (cm^2)
+DXDTRBMC	Trunk BMC (g)
+DXDTRBMD	Trunk Bone BMD (g/cm^2)
+DXATRTV	Trunk Tissue Invalidity Code
+DXXTRFAT	Trunk Fat (g)
+DXDTRLE	Trunk Lean excl BMC (g)
+DXXTRLI	Trunk Lean incl BMC (g)
+DXDTRTOT	Trunk Total (g)
+DXDTRPF	Trunk Percent Fat
+DXDSTA	Subtotal Area (cm^2)
+DXDSTBMC	Subtotal BMC (g)
+DXDSTBMD	Subtotal BMD (g/cm^2)
+DXDSTFAT	Subtotal Fat (g)
+DXDSTLE	Subtotal Lean excl BMC (g)
+DXDSTLI	Subtotal Lean incl BMC (g)
+DXDSTTOT	Subtotal (Total excl Head) (g)
+DXDSTPF	Subtotal Percent Fat
+DXDTOA	Total Area (cm^2)
+DXDTOBMC	Total Bone Mineral Content (g)
+DXDTOBMD	Total Bone Mineral Density (g/cm^2)
+DXDTOFAT	Total Fat (g)
+DXDTOLE	Total Lean excl BMC (g)
+DXDTOLI	Total Lean incl BMC (g)
+DXDTOTOT	Total Lean+Fat (g)
+DXDTOPF	Total Percent Fat

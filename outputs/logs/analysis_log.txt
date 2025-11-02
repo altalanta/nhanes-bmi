@@ -1,0 +1,45 @@
+2025-11-02 13:21:26 | DXA percent fat variable:DXDHEPF
+2025-11-02 13:21:26 | Analytic rows: 2576; %BF missing among eligibles: 24.7%
+2025-11-02 13:21:27 | Analysis complete. Outputs written to/Users/artemisfolle/Documents/Coding_Projects/nhanes-bmi-bodyfat/outputs
+2025-11-02 13:21:41 | DXA percent fat variable:DXDHEPF
+2025-11-02 13:21:41 | Analytic rows: 2576; %BF missing among eligibles: 24.7%
+2025-11-02 13:21:43 | Analysis complete. Outputs written to/Users/artemisfolle/Documents/Coding_Projects/nhanes-bmi-bodyfat/outputs
+2025-11-02 13:23:41 | DXA percent fat variable:DXDHEPF
+2025-11-02 13:23:41 | Analytic rows: 2576; %BF missing among eligibles: 24.7%
+2025-11-02 13:23:43 | Analysis complete. Outputs written to/Users/artemisfolle/Documents/Coding_Projects/nhanes-bmi-bodyfat/outputs
+2025-11-02 13:25:18 | DXA percent fat variable:DXDHEPF
+2025-11-02 13:25:18 | Analytic rows: 2576; %BF missing among eligibles: 24.7%
+2025-11-02 13:25:19 | Analysis complete. Outputs written to/Users/artemisfolle/Documents/Coding_Projects/nhanes-bmi-bodyfat/outputs
+2025-11-02 13:25:47 | DXA percent fat variable:DXDHEPF
+2025-11-02 13:25:47 | Analytic rows: 2576; %BF missing among eligibles: 24.7%
+2025-11-02 13:25:49 | Analysis complete. Outputs written to/Users/artemisfolle/Documents/Coding_Projects/nhanes-bmi-bodyfat/outputs
+2025-11-02 13:26:15 | DXA percent fat variable:DXDHEPF
+2025-11-02 13:26:15 | Analytic rows: 2576; %BF missing among eligibles: 24.7%
+2025-11-02 13:26:17 | Analysis complete. Outputs written to/Users/artemisfolle/Documents/Coding_Projects/nhanes-bmi-bodyfat/outputs
+2025-11-02 13:27:11 | DXA percent fat variable:DXDHEPF
+2025-11-02 13:27:11 | Analytic rows: 2576; %BF missing among eligibles: 24.7%
+2025-11-02 13:27:13 | Analysis complete. Outputs written to/Users/artemisfolle/Documents/Coding_Projects/nhanes-bmi-bodyfat/outputs
+2025-11-02 13:28:22 | DXA percent fat variable:DXDHEPF
+2025-11-02 13:28:22 | Analytic rows: 2576; %BF missing among eligibles: 24.7%
+2025-11-02 13:28:23 | Analysis complete. Outputs written to/Users/artemisfolle/Documents/Coding_Projects/nhanes-bmi-bodyfat/outputs
+2025-11-02 13:28:47 | DXA percent fat variable:DXDHEPF
+2025-11-02 13:28:47 | Analytic rows: 2576; %BF missing among eligibles: 24.7%
+2025-11-02 13:28:49 | Analysis complete. Outputs written to/Users/artemisfolle/Documents/Coding_Projects/nhanes-bmi-bodyfat/outputs
+2025-11-02 13:29:28 | DXA percent fat variable:DXDHEPF
+2025-11-02 13:29:28 | Analytic rows: 2576; %BF missing among eligibles: 24.7%
+2025-11-02 13:29:30 | Analysis complete. Outputs written to/Users/artemisfolle/Documents/Coding_Projects/nhanes-bmi-bodyfat/outputs
+2025-11-02 13:30:12 | DXA percent fat variable:DXDHEPF
+2025-11-02 13:30:12 | Analytic rows: 2576; %BF missing among eligibles: 24.7%
+2025-11-02 13:30:14 | Analysis complete. Outputs written to/Users/artemisfolle/Documents/Coding_Projects/nhanes-bmi-bodyfat/outputs
+2025-11-02 13:37:35 | DXA percent fat variable:DXDHEPF
+2025-11-02 13:37:35 | Analytic rows: 2576; %BF missing among eligibles: 24.7%
+2025-11-02 13:37:36 | Analysis complete. Outputs written to/Users/artemisfolle/Documents/Coding_Projects/nhanes-bmi-bodyfat/outputs
+2025-11-02 13:41:44 | DXA percent fat variable:DXDHEPF
+2025-11-02 13:41:44 | Analytic rows: 2576; %BF missing among eligibles: 24.7%
+2025-11-02 13:41:45 | Analysis complete. Outputs written to~/Documents/Coding_Projects/nhanes-bmi-bodyfat/outputs
+2025-11-02 14:00:30 | DXA percent fat variable:DXDTOPF | Label:Total Percent Fat
+2025-11-02 14:00:30 | Analytic rows: 2240; %BF missing among eligibles: 34.5%
+2025-11-02 14:00:31 | Analysis complete. Outputs written to/Users/artemisfolle/Documents/Coding_Projects/nhanes-bmi-bodyfat/outputs
+2025-11-02 14:01:08 | DXA percent fat variable:DXDTOPF | Label:Total Percent Fat
+2025-11-02 14:01:08 | Analytic rows: 2240; %BF missing among eligibles: 34.5%
+2025-11-02 14:01:10 | Analysis complete. Outputs written to/Users/artemisfolle/Documents/Coding_Projects/nhanes-bmi-bodyfat/outputs

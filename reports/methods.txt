@@ -1,0 +1,4 @@
+NHANES 2017-2018 (cycle J); adults 20-59 years.
+DXA whole-body percent fat variable: DXDTOPF
+Design: MEC weights (WTMEC2YR), strata (SDMVSTRA), PSU (SDMVPSU); jackknife linearization.
+Analytic sample: n=2240; %BF missing among eligibles: 34.5%.

@@ -1,0 +1,4 @@
+model,term,estimate,se,df,t_value,p_value
+Linear,BMXBMI,0.724164435382589,NA,15,NA,NA
+Quadratic,BMXBMI^2,-0.005646650181100695,NA,15,NA,NA
+LOESS_vs_linear,max_abs_diff,6.866707003362436,NA,NA,NA,NA

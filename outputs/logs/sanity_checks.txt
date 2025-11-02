@@ -1,0 +1,4 @@
+Median %BF Male (Normal BMI): 21.6
+Median %BF Female (Normal BMI): 32.3
+Mean %BF Diff (Obesity III - Normal) Male: 14.95
+Mean %BF Diff (Obesity III - Normal) Female: 15.04
